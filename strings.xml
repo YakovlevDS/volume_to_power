@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Volume Power</string>
+    <string name="svc_desc">Перехоплює кнопку гучності, щоб вмикати й вимикати екран, і не дає екрану засинати.</string>
+</resources>
